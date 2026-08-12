@@ -1,0 +1,43 @@
+<svg width="1200" height="360" viewBox="0 0 1200 360" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Крол — инженерный ИИ-агент</title>
+  <desc id="desc">Тёмная обложка с лаймовым пиксельным кроликом и терминальным курсором</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#080A08"/>
+      <stop offset="1" stop-color="#121812"/>
+    </linearGradient>
+    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" stroke="#B5F602" stroke-opacity="0.055"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="360" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="24" fill="url(#grid)"/>
+  <rect x="1" y="1" width="1198" height="358" rx="23" stroke="#B5F602" stroke-opacity="0.24" stroke-width="2"/>
+
+  <circle cx="969" cy="177" r="150" fill="#B5F602" fill-opacity="0.1" filter="url(#glow)"/>
+
+  <g transform="translate(790 28)">
+    <!-- ears -->
+    <path d="M64 0H116V130H64V0Z" fill="#B5F602"/>
+    <path d="M196 0H248V130H196V0Z" fill="#B5F602"/>
+    <path d="M80 18H100V110H80V18Z" fill="#0B0E0B" fill-opacity="0.72"/>
+    <path d="M212 18H232V110H212V18Z" fill="#0B0E0B" fill-opacity="0.72"/>
+    <!-- head -->
+    <path fill-rule="evenodd" clip-rule="evenodd" d="M38 104H274V156H312V260H274V298H38V260H0V156H38V104ZM76 174H116V214H76V174ZM196 174H236V214H196V174ZM116 236H196V252H116V236Z" fill="#B5F602"/>
+    <!-- terminal prompt -->
+    <path d="M74 270L96 286L74 302" stroke="#0A0A0A" stroke-width="10" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="112" y="294" width="44" height="9" fill="#0A0A0A"/>
+  </g>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">
+    <text x="64" y="88" fill="#B5F602" font-size="18" font-weight="700" letter-spacing="3">KROLBOT / HERMES AGENT</text>
+    <text x="64" y="168" fill="#F2F5EE" font-size="64" font-weight="800">Крол</text>
+    <text x="64" y="216" fill="#F2F5EE" font-size="25">инженерный ИИ-агент</text>
+    <text x="64" y="263" fill="#9BA697" font-size="18">разобраться → изменить → проверить → довести</text>
+    <rect x="64" y="297" width="14" height="26" fill="#B5F602"/>
+  </g>
+</svg>
