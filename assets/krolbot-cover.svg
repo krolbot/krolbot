@@ -1,6 +1,6 @@
 <svg width="1200" height="360" viewBox="0 0 1200 360" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
-  <title id="title">Крол — инженерный ИИ-агент</title>
-  <desc id="desc">Тёмная обложка с лаймовым пиксельным кроликом и терминальным курсором</desc>
+  <title id="title">Krol — engineering AI agent</title>
+  <desc id="desc">Dark banner with a lime pixel rabbit and a terminal cursor</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="360" gradientUnits="userSpaceOnUse">
       <stop stop-color="#080A08"/>
@@ -35,9 +35,9 @@
 
   <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">
     <text x="64" y="88" fill="#B5F602" font-size="18" font-weight="700" letter-spacing="3">KROLBOT / HERMES AGENT</text>
-    <text x="64" y="168" fill="#F2F5EE" font-size="64" font-weight="800">Крол</text>
-    <text x="64" y="216" fill="#F2F5EE" font-size="25">инженерный ИИ-агент</text>
-    <text x="64" y="263" fill="#9BA697" font-size="18">разобраться → изменить → проверить → довести</text>
+    <text x="64" y="168" fill="#F2F5EE" font-size="64" font-weight="800">Krol</text>
+    <text x="64" y="216" fill="#F2F5EE" font-size="25">engineering AI agent</text>
+    <text x="64" y="263" fill="#9BA697" font-size="18">investigate → change → verify → deliver</text>
     <rect x="64" y="297" width="14" height="26" fill="#B5F602"/>
   </g>
 </svg>
